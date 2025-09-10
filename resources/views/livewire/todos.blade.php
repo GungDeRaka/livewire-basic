@@ -1,19 +1,20 @@
 <div>
-    {{-- Knowing others is intelligence; knowing yourself is true wisdom. --}}
-    {{--! ini tanpa pake tag form
-     <input type="text" wire:model='todo'>
-    <button type="button" wire:click='add'>Add new todo</button> 
-    ! yg bawah pake tag form--}}
-
-    <form wire:submit='add'>
-    <input type="text" wire:model='todo'>
-    <button type="submit">Add new todo</button>
+    <form action="" wire:submit="add">
+        <input type="text" wire:model="todo">
+        {{--!explore model. lebihbanyak lagi
+         <input type="text" wire:model.live.debounce="todo">
+        ".live" ini berfungsi untuk memantau tiap perubahan huruf saat diketik 
+        ".debounce" meneteksi ketika kamu berhenti ngetik 2,5ms akan update --}}
+        <button type="submit" >Add Todo</button>
     </form>
 
+    <span>Current Todo: {{ $todo }}</span>
+    <br>
     <hr>
+    <br>
     <ul>
-        @foreach ($todos as $todo)
-            <li>{{ $todo }}</li> 
+        @foreach($todos as $todo)
+            <li>{{ $todo }}</li>
         @endforeach
     </ul>
 </div>

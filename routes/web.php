@@ -8,3 +8,5 @@ Route::get('/', function () {
 });
 
 Route::get('/todos',Todos::class);
+
+Route::get('/komik', \App\Livewire\KomikController::class);
