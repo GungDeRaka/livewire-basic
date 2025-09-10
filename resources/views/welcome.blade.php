@@ -9,9 +9,6 @@
 </head>
 
 <body>
-    {{-- <h1>Hello World!</h1> --}}
-    {{-- <livewire:hello-world />
-    <livewire:counter/> --}}
     <livewire:todos />
 </body>
 

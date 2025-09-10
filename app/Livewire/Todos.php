@@ -2,8 +2,11 @@
 
 namespace App\Livewire;
 
+use Livewire\Attributes\Title;
 use Livewire\Component;
 
+#[Title('My Todo List')]
+// diatas merupakan cara memberi titel pada halaman livewire dengan menggunakan attribute title
 class Todos extends Component
 {
     public $todo = '';
