@@ -32,8 +32,9 @@
                         <div class="hidden md:block">
                             <div class="ml-10 flex items-baseline space-x-4">
                                 <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
-                                <x-nav-link href="/" :active="request()->routeIs('todos')">Todos</x-nav-link>                                
-                                <x-nav-link href="/counter" :active="request()->routeIs('counter')">Counter</x-nav-link>                                
+                                <x-nav-link href="/" :active="request()->is('/')">Todos</x-nav-link>                                
+                                <x-nav-link href="/counter" :active="request()->is('counter')">Counter</x-nav-link>                                
+                                <x-nav-link href="/posts" :active="request()->is('posts')">Posts</x-nav-link>                                
                             </div>
                         </div>
                     </div>
