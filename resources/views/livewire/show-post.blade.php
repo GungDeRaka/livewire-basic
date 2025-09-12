@@ -1,8 +1,10 @@
 <div>
     {{-- Nothing in the world is as soft and yielding as water. --}}
-    <h2>Posts</h2>
+    <h2 class="font-bold text-xl pb-2">Posts</h2>
 
-    <table class="min-w-full divide-y-2 divide-gray-400">
+    <a href="posts/create" class="border border-green-400 bg-green-400 hover:bg-white p-1 rounded-xl">Create Post</a>
+
+    <table class="min-w-full divide-y-2 divide-gray-400 m-4">
         <thead>
             <tr>
                 <th class="px-3 py-2 whitespace-nowrap bg-gray-300">No</th>
